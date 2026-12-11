@@ -13,8 +13,8 @@ import net.neoforged.neoforge.data.event.GatherDataEvent;
 public final class ItemResistanceDataEntryPoint {
     public ItemResistanceDataEntryPoint(IEventBus modBus) {
         modBus.addListener(GatherDataEvent.Client.class, event -> {
-            event.createProvider(IRLanguageProvider::new);
-            event.createProvider(output -> ApexUtil.createMetadataProvider(output, Component.literal("ItemResistance resources"), PackType.SERVER_DATA));
+            event.addProvider(IRLanguageProvider::new);
+            event.addProvider(output -> ApexUtil.createMetadataProvider(output, Component.literal("ItemResistance resources"), PackType.SERVER_DATA));
         });
     }
 }
