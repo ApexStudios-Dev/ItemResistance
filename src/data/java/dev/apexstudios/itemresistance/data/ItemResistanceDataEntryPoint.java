@@ -15,10 +15,10 @@ public final class ItemResistanceDataEntryPoint {
 
     public ItemResistanceDataEntryPoint(IEventBus modBus) {
         modBus.addListener(GatherDataEvent.Client.class, event -> {
-            event.createProvider(output -> DataGenUtil.metadata(output, PACK_DESC, PackType.SERVER_DATA));
-            event.createProvider(LangProvider::new);
-            event.createProvider(BlockTagProvider::new);
-            event.createProvider(ItemTagProvider::new);
+            event.addProvider(output -> DataGenUtil.metadata(output, PACK_DESC, PackType.SERVER_DATA));
+            event.addProvider(LangProvider::new);
+            event.addProvider(BlockTagProvider::new);
+            event.addProvider(ItemTagProvider::new);
         });
     }
 }
