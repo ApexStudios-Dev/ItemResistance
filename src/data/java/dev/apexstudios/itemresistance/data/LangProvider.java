@@ -6,7 +6,7 @@ import net.minecraft.data.PackOutput;
 
 final class LangProvider extends LanguageProvider {
     LangProvider(PackOutput output) {
-        super(output, ItemResistance.ID);
+        super(output);
     }
 
     @Override

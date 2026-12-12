@@ -12,7 +12,7 @@ import net.minecraft.world.level.block.Block;
 
 final class BlockTagProvider extends TagsProvider<Block> {
     BlockTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-        super(output, Registries.BLOCK, lookupProvider, ItemResistance.ID);
+        super(output, Registries.BLOCK, lookupProvider);
     }
 
     @Override

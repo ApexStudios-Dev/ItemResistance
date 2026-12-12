@@ -1,7 +1,6 @@
 package dev.apexstudios.itemresistance.data;
 
 import dev.apexstudios.apexcore.api.data.DataGenUtil;
-import dev.apexstudios.itemresistance.api.ItemResistance;
 import java.util.concurrent.CompletableFuture;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
@@ -11,7 +10,7 @@ import net.minecraft.world.item.Item;
 
 final class ItemTagProvider extends TagsProvider<Item> {
     ItemTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-        super(output, Registries.ITEM, lookupProvider, ItemResistance.ID);
+        super(output, Registries.ITEM, lookupProvider);
     }
 
     @Override
