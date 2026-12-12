@@ -6,7 +6,7 @@ import net.neoforged.neoforge.common.data.LanguageProvider;
 
 final class IRLanguageProvider extends LanguageProvider {
     IRLanguageProvider(PackOutput output) {
-        super(output, ItemResistance.ID, "en_us");
+        super(output, "en_us");
     }
 
     @Override
